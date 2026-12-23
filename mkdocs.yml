@@ -1,0 +1,6 @@
+site_name: Saryani's Portfolio
+nav:
+ - About: index.md
+ - Work: work.md
+ - Contact: contact.md
+
