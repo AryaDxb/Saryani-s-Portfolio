@@ -1,10 +1,8 @@
-# Welcome to My Portfolio
-
-# About me
+# Hi, I'm Saryani Sarto
 
 I am an experience Software Developer (Backend and Fullstack Developer).
-I have develop some application (Web base RESTful APIs, Web services and Desktop applications) such as Payment gateway, Core Banking applications (8+ years),
-ATM Driving, Internet Banking, ISO8583 (Banking), Stocks Trading applications, Voip applications etc.
+I have develop some applications (Web base RESTful APIs, Web services Desktop applications), such as Payment Gateway, Core Banking applications (8+ years),
+ATM Driving, Internet Banking, Stocks Trading application, Voip application etc.
 I have successfully designed, developed, and supported live and used applications.
 I strive for continued excellence.
 I provide exceptional contributions to customer service for all customers.
